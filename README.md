@@ -92,7 +92,7 @@ python air_writer_fastapi.py         # optional desktop webcam client
 Bhagwan Prasai, Avishek Gautam, Shruti Sapkota, Biniv Maharjan, Nirajan Acharya (supervisor)
 Department of Computer and Electronics Engineering, Kantipur Engineering College, Lalitpur, Nepal.
 
-## Citation
+## Citations
 
 ```bibtex
 @article{prasai2026hybrid,
