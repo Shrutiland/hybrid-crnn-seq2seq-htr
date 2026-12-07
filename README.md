@@ -22,7 +22,7 @@ After cleaning, 101,544 IAM word images were randomly split 70/15/15 (seed 42) i
 71,081 train, 15,232 validation and 15,231 test samples (see `src/model_monolithic.py`).
 The reported test results are on this random held-out split. This is **not** the official
 IAM writer-independent split, so these numbers are not directly comparable to results
-reported on that split.
+reported on that splits.
 
 ## Repository layout
 
