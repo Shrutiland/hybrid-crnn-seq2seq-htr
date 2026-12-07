@@ -1,0 +1,18 @@
+torch
+torchvision
+numpy
+pandas
+scipy
+scikit-learn
+opencv-python
+matplotlib
+seaborn
+tqdm
+python-Levenshtein
+
+# Demo only (demo/)
+fastapi
+uvicorn
+pydantic
+requests
+mediapipe==0.10.14

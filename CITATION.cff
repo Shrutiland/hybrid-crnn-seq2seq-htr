@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Hybrid CRNN with Seq2Seq Attention Mechanism for Handwriting Recognition"
+type: software
+license: MIT
+authors:
+  - family-names: Prasai
+    given-names: Bhagwan
+    affiliation: "Kantipur Engineering College, Lalitpur, Nepal"
+  - family-names: Gautam
+    given-names: Avishek
+    affiliation: "Kantipur Engineering College, Lalitpur, Nepal"
+  - family-names: Sapkota
+    given-names: Shruti
+    affiliation: "Kantipur Engineering College, Lalitpur, Nepal"
+  - family-names: Maharjan
+    given-names: Biniv
+    affiliation: "Kantipur Engineering College, Lalitpur, Nepal"
+  - family-names: Acharya
+    given-names: Nirajan
+    affiliation: "Kantipur Engineering College, Lalitpur, Nepal"
+preferred-citation:
+  type: article
+  title: "Hybrid CRNN with Seq2Seq Attention Mechanism for Handwriting Recognition"
+  authors:
+    - family-names: Prasai
+      given-names: Bhagwan
+    - family-names: Gautam
+      given-names: Avishek
+    - family-names: Sapkota
+      given-names: Shruti
+    - family-names: Maharjan
+      given-names: Biniv
+    - family-names: Acharya
+      given-names: Nirajan
+  journal: "International Journal on Engineering Technology"
+  volume: 3
+  issue: 2
+  start: 1
+  end: 14
+  year: 2026
+  doi: "10.3126/injet.v3i2.95148"
+  url: "https://www.nepjol.info/index.php/injet/article/view/95148"

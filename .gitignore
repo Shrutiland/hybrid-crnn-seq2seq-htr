@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Data (IAM has its own license - do not redistribute)
+data/
+outputs/
+*.csv
+processed_word_dataset/
+dataset/
+word/
+
+# Model weights (share via GitHub Releases / Hugging Face instead)
+*.pth
+*.pt
+checkpoints*/
+model/
+
+# Demo app runtime data (contain personal notes)
+*.db
+*.sqlite
+demo/data/
+airwrite_*.png
+
+# Misc
+.DS_Store
