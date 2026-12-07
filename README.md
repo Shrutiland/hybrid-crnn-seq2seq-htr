@@ -73,9 +73,9 @@ The CTC baselines in `src/baselines_ctc/` read `HTR_DATA_DIR` the same way.
 
 Weights are not stored in git. If released, they will be linked from GitHub Releases.
 
-## Demo: air-writing note-taking app (AirBender)
+## Demo: air-writing note-taking app
 
-`demo/` contains the web app from the earlier **AirBender** minor project
+`demo/` contains a demo web app
 (FastAPI backend + browser UI with MediaPipe hand tracking, SQLite notes storage) that uses the
 trained model for real-time air-writing recognition. It is a demonstration, not part of the
 paper's experiments. CORS is open (`*`) for local use; do not expose it publicly as-is.
@@ -91,9 +91,6 @@ python air_writer_fastapi.py         # optional desktop webcam client
 
 Bhagwan Prasai, Avishek Gautam, Shruti Sapkota, Biniv Maharjan, Nirajan Acharya (supervisor)
 Department of Computer and Electronics Engineering, Kantipur Engineering College, Lalitpur, Nepal.
-
-The demo application grew out of the AirBender minor project (March 2026) by
-Agrim Karki, Avishek Gautam, Bhagwan Prasai and Biniv Maharjan, supervised by Er. Aliz Shrestha.
 
 ## Citation
 
